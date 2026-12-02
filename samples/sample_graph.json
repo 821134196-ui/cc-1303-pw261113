@@ -1,0 +1,42 @@
+{
+  "name": "equal-length-ties-and-out-of-bounds-weights",
+  "description": "小型有向图：S->T 存在三条同权(5)路径，其中 e01-e02 与 e03-e04 是同跳数等长路径，e05-e06-e07 是三跳等权路径。updates 脚本依次制造 tie 易主、子树失效、边禁用/恢复与离树边借用等场景。out_of_bounds_cases 是必须被权重域校验拒绝的越界/非法权重。",
+  "weight_max": 1000000000,
+  "source": "S",
+  "target": "T",
+  "nodes": ["S", "A", "B", "C", "D", "T"],
+  "equal_cost_routes_initial": [
+    {"edges": ["e01", "e02"], "cost": 5, "hops": 2, "note": "与 e03-e04 同跳数等长，字典序最小，初始规范路径"},
+    {"edges": ["e03", "e04"], "cost": 5, "hops": 2, "note": "同跳数等长备选"},
+    {"edges": ["e05", "e06", "e07"], "cost": 5, "hops": 3, "note": "更长跳数的等权路径"}
+  ],
+  "edges": [
+    {"eid": "e01", "u": "S", "v": "A", "weight": 2},
+    {"eid": "e02", "u": "A", "v": "T", "weight": 3},
+    {"eid": "e03", "u": "S", "v": "B", "weight": 2},
+    {"eid": "e04", "u": "B", "v": "T", "weight": 3},
+    {"eid": "e05", "u": "S", "v": "C", "weight": 1},
+    {"eid": "e06", "u": "C", "v": "D", "weight": 1},
+    {"eid": "e07", "u": "D", "v": "T", "weight": 3},
+    {"eid": "e08", "u": "A", "v": "C", "weight": 1},
+    {"eid": "e09", "u": "B", "v": "D", "weight": 1},
+    {"eid": "e10", "u": "C", "v": "T", "weight": 6}
+  ],
+  "updates": [
+    {"eid": "e02", "weight": 4, "scene": "初始规范树边 e02 权重上升 -> T 子树局部重算，tie 易主到 e03-e04"},
+    {"eid": "e04", "weight": 4, "scene": "新树边 e04 上升 -> T 再次局部重算，tie 易主到 e05-e06-e07"},
+    {"eid": "e07", "weight": 2, "scene": "树边 e07 下降 -> 沿边传播，T 费用降到 4"},
+    {"eid": "e01", "active": false, "scene": "禁用 S->A（树边，A 子树仅 A）-> A 不可达，其余表借用"},
+    {"eid": "e01", "weight": 1, "active": true, "scene": "以更优权值恢复 e01 -> 下降传播，A 恢复"},
+    {"eid": "e10", "weight": 9, "scene": "更新不在规范树上的 e10 且上升 -> 整张源表借用，零边扫描"},
+    {"eid": "e10", "weight": 1, "scene": "离树边 e10 大幅下降 -> 传播使 S->T 降到 2（e05-e10）"}
+  ],
+  "out_of_bounds_cases": [
+    {"label": "negative", "weight": -5, "expected_code": "negative"},
+    {"label": "above_max", "weight": 9999999999, "expected_code": "out_of_range"},
+    {"label": "fractional", "weight": 1.5, "expected_code": "non_integer"},
+    {"label": "string", "weight": "heavy", "expected_code": "type"},
+    {"label": "boolean", "weight": true, "expected_code": "bool"},
+    {"label": "overflow_float", "weight": 1e999, "expected_code": "nan_inf"}
+  ]
+}

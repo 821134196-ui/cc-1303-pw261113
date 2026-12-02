@@ -1,0 +1,1532 @@
+{
+  "sample": {
+    "label": "sample-equal-ties",
+    "source": "S",
+    "steps": 7,
+    "parity_all_match": true,
+    "impact_total": {
+      "edge_scans": 13,
+      "relax_attempts": 13,
+      "relax_updates": 7,
+      "settled": 5,
+      "seeds": 11,
+      "subtree_size": 3,
+      "borrowed": false,
+      "elapsed_ms": 0.0628
+    },
+    "full_total": {
+      "edge_scans": 67,
+      "relax_attempts": 67,
+      "relax_updates": 45,
+      "settled": 41,
+      "seeds": 0,
+      "subtree_size": 0,
+      "borrowed": false,
+      "elapsed_ms": 0.0358
+    },
+    "saving": {
+      "edge_scan_speedup_x": 5.15,
+      "relax_speedup_x": 6.43,
+      "time_speedup_x": 0.57,
+      "edge_scan_reduction_pct": 80.6
+    },
+    "per_step": [
+      {
+        "step": 1,
+        "edge": "e02",
+        "kind": "increase-subtree",
+        "old_effective": 3,
+        "new_effective": 4,
+        "impact": {
+          "edge_scans": 4,
+          "relax_attempts": 4,
+          "relax_updates": 2,
+          "settled": 1,
+          "seeds": 4,
+          "subtree_size": 1,
+          "borrowed": false,
+          "elapsed_ms": 0.0136
+        },
+        "full_recompute": {
+          "edge_scans": 10,
+          "relax_attempts": 10,
+          "relax_updates": 7,
+          "settled": 6,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 0.005
+        },
+        "parity": true
+      },
+      {
+        "step": 2,
+        "edge": "e04",
+        "kind": "increase-subtree",
+        "old_effective": 3,
+        "new_effective": 4,
+        "impact": {
+          "edge_scans": 4,
+          "relax_attempts": 4,
+          "relax_updates": 2,
+          "settled": 1,
+          "seeds": 4,
+          "subtree_size": 1,
+          "borrowed": false,
+          "elapsed_ms": 0.0133
+        },
+        "full_recompute": {
+          "edge_scans": 10,
+          "relax_attempts": 10,
+          "relax_updates": 7,
+          "settled": 6,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 0.0075
+        },
+        "parity": true
+      },
+      {
+        "step": 3,
+        "edge": "e07",
+        "kind": "decrease-propagation",
+        "old_effective": 3,
+        "new_effective": 2,
+        "impact": {
+          "edge_scans": 1,
+          "relax_attempts": 1,
+          "relax_updates": 1,
+          "settled": 1,
+          "seeds": 1,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 0.008
+        },
+        "full_recompute": {
+          "edge_scans": 10,
+          "relax_attempts": 10,
+          "relax_updates": 7,
+          "settled": 6,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 0.005
+        },
+        "parity": true
+      },
+      {
+        "step": 4,
+        "edge": "e01",
+        "kind": "increase-subtree",
+        "old_effective": 2,
+        "new_effective": null,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 1,
+          "borrowed": false,
+          "elapsed_ms": 0.0078
+        },
+        "full_recompute": {
+          "edge_scans": 7,
+          "relax_attempts": 7,
+          "relax_updates": 6,
+          "settled": 5,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 0.0044
+        },
+        "parity": true
+      },
+      {
+        "step": 5,
+        "edge": "e01",
+        "kind": "decrease-propagation",
+        "old_effective": null,
+        "new_effective": 1,
+        "impact": {
+          "edge_scans": 3,
+          "relax_attempts": 3,
+          "relax_updates": 1,
+          "settled": 1,
+          "seeds": 1,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 0.0103
+        },
+        "full_recompute": {
+          "edge_scans": 10,
+          "relax_attempts": 10,
+          "relax_updates": 6,
+          "settled": 6,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 0.0051
+        },
+        "parity": true
+      },
+      {
+        "step": 6,
+        "edge": "e10",
+        "kind": "borrowed",
+        "old_effective": 6,
+        "new_effective": 9,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.0011
+        },
+        "full_recompute": {
+          "edge_scans": 10,
+          "relax_attempts": 10,
+          "relax_updates": 6,
+          "settled": 6,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 0.0043
+        },
+        "parity": true
+      },
+      {
+        "step": 7,
+        "edge": "e10",
+        "kind": "decrease-propagation",
+        "old_effective": 9,
+        "new_effective": 1,
+        "impact": {
+          "edge_scans": 1,
+          "relax_attempts": 1,
+          "relax_updates": 1,
+          "settled": 1,
+          "seeds": 1,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 0.0086
+        },
+        "full_recompute": {
+          "edge_scans": 10,
+          "relax_attempts": 10,
+          "relax_updates": 6,
+          "settled": 6,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 0.0045
+        },
+        "parity": true
+      }
+    ]
+  },
+  "grid_50": {
+    "label": "grid-50x50-localized",
+    "source": 0,
+    "steps": 24,
+    "parity_all_match": true,
+    "impact_total": {
+      "edge_scans": 509,
+      "relax_attempts": 509,
+      "relax_updates": 193,
+      "settled": 133,
+      "seeds": 70,
+      "subtree_size": 127,
+      "borrowed": false,
+      "elapsed_ms": 23.4749
+    },
+    "full_total": {
+      "edge_scans": 117533,
+      "relax_attempts": 117533,
+      "relax_updates": 70621,
+      "settled": 60000,
+      "seeds": 0,
+      "subtree_size": 0,
+      "borrowed": false,
+      "elapsed_ms": 98.0074
+    },
+    "saving": {
+      "edge_scan_speedup_x": 230.91,
+      "relax_speedup_x": 365.91,
+      "time_speedup_x": 4.17,
+      "edge_scan_reduction_pct": 99.6
+    },
+    "per_step": [
+      {
+        "step": 1,
+        "edge": "g1110",
+        "kind": "borrowed",
+        "old_effective": 4,
+        "new_effective": 4,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 1.0218
+        },
+        "full_recompute": {
+          "edge_scans": 4900,
+          "relax_attempts": 4900,
+          "relax_updates": 2945,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.8755
+        },
+        "parity": true
+      },
+      {
+        "step": 2,
+        "edge": "g0818",
+        "kind": "increase-subtree",
+        "old_effective": 4,
+        "new_effective": 8,
+        "impact": {
+          "edge_scans": 8,
+          "relax_attempts": 8,
+          "relax_updates": 3,
+          "settled": 2,
+          "seeds": 3,
+          "subtree_size": 2,
+          "borrowed": false,
+          "elapsed_ms": 1.4166
+        },
+        "full_recompute": {
+          "edge_scans": 4900,
+          "relax_attempts": 4900,
+          "relax_updates": 2945,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.7739
+        },
+        "parity": true
+      },
+      {
+        "step": 3,
+        "edge": "g1007",
+        "kind": "increase-subtree",
+        "old_effective": 1,
+        "new_effective": null,
+        "impact": {
+          "edge_scans": 11,
+          "relax_attempts": 11,
+          "relax_updates": 3,
+          "settled": 3,
+          "seeds": 3,
+          "subtree_size": 3,
+          "borrowed": false,
+          "elapsed_ms": 1.2152
+        },
+        "full_recompute": {
+          "edge_scans": 4899,
+          "relax_attempts": 4899,
+          "relax_updates": 2943,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.6253
+        },
+        "parity": true
+      },
+      {
+        "step": 4,
+        "edge": "g1206",
+        "kind": "decrease-propagation",
+        "old_effective": 4,
+        "new_effective": 1,
+        "impact": {
+          "edge_scans": 3,
+          "relax_attempts": 3,
+          "relax_updates": 1,
+          "settled": 1,
+          "seeds": 1,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 0.8816
+        },
+        "full_recompute": {
+          "edge_scans": 4899,
+          "relax_attempts": 4899,
+          "relax_updates": 2944,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 4.2831
+        },
+        "parity": true
+      },
+      {
+        "step": 5,
+        "edge": "g1115",
+        "kind": "borrowed",
+        "old_effective": 4,
+        "new_effective": 5,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.004
+        },
+        "full_recompute": {
+          "edge_scans": 4899,
+          "relax_attempts": 4899,
+          "relax_updates": 2944,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.4422
+        },
+        "parity": true
+      },
+      {
+        "step": 6,
+        "edge": "g0817",
+        "kind": "increase-subtree",
+        "old_effective": 1,
+        "new_effective": 7,
+        "impact": {
+          "edge_scans": 104,
+          "relax_attempts": 104,
+          "relax_updates": 41,
+          "settled": 26,
+          "seeds": 13,
+          "subtree_size": 26,
+          "borrowed": false,
+          "elapsed_ms": 2.6568
+        },
+        "full_recompute": {
+          "edge_scans": 4899,
+          "relax_attempts": 4899,
+          "relax_updates": 2943,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 6.5835
+        },
+        "parity": true
+      },
+      {
+        "step": 7,
+        "edge": "g1115",
+        "kind": "borrowed",
+        "old_effective": 5,
+        "new_effective": null,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.0051
+        },
+        "full_recompute": {
+          "edge_scans": 4898,
+          "relax_attempts": 4898,
+          "relax_updates": 2943,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.9474
+        },
+        "parity": true
+      },
+      {
+        "step": 8,
+        "edge": "g1210",
+        "kind": "increase-subtree",
+        "old_effective": 2,
+        "new_effective": 3,
+        "impact": {
+          "edge_scans": 80,
+          "relax_attempts": 80,
+          "relax_updates": 33,
+          "settled": 20,
+          "seeds": 13,
+          "subtree_size": 20,
+          "borrowed": false,
+          "elapsed_ms": 1.5164
+        },
+        "full_recompute": {
+          "edge_scans": 4898,
+          "relax_attempts": 4898,
+          "relax_updates": 2942,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.7407
+        },
+        "parity": true
+      },
+      {
+        "step": 9,
+        "edge": "g0810",
+        "kind": "decrease-propagation",
+        "old_effective": 5,
+        "new_effective": 3,
+        "impact": {
+          "edge_scans": 7,
+          "relax_attempts": 7,
+          "relax_updates": 3,
+          "settled": 3,
+          "seeds": 1,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 0.8851
+        },
+        "full_recompute": {
+          "edge_scans": 4898,
+          "relax_attempts": 4898,
+          "relax_updates": 2943,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 4.2074
+        },
+        "parity": true
+      },
+      {
+        "step": 10,
+        "edge": "g0911",
+        "kind": "increase-subtree",
+        "old_effective": 3,
+        "new_effective": 9,
+        "impact": {
+          "edge_scans": 3,
+          "relax_attempts": 3,
+          "relax_updates": 1,
+          "settled": 1,
+          "seeds": 1,
+          "subtree_size": 1,
+          "borrowed": false,
+          "elapsed_ms": 1.29
+        },
+        "full_recompute": {
+          "edge_scans": 4898,
+          "relax_attempts": 4898,
+          "relax_updates": 2943,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.5391
+        },
+        "parity": true
+      },
+      {
+        "step": 11,
+        "edge": "g2729",
+        "kind": "borrowed",
+        "old_effective": 5,
+        "new_effective": null,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.0047
+        },
+        "full_recompute": {
+          "edge_scans": 4897,
+          "relax_attempts": 4897,
+          "relax_updates": 2943,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.4824
+        },
+        "parity": true
+      },
+      {
+        "step": 12,
+        "edge": "g2623",
+        "kind": "increase-subtree",
+        "old_effective": 1,
+        "new_effective": 3,
+        "impact": {
+          "edge_scans": 8,
+          "relax_attempts": 8,
+          "relax_updates": 2,
+          "settled": 2,
+          "seeds": 3,
+          "subtree_size": 2,
+          "borrowed": false,
+          "elapsed_ms": 1.2922
+        },
+        "full_recompute": {
+          "edge_scans": 4897,
+          "relax_attempts": 4897,
+          "relax_updates": 2941,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.7896
+        },
+        "parity": true
+      },
+      {
+        "step": 13,
+        "edge": "g2723",
+        "kind": "borrowed",
+        "old_effective": 4,
+        "new_effective": 3,
+        "impact": {
+          "edge_scans": 1,
+          "relax_attempts": 1,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.9567
+        },
+        "full_recompute": {
+          "edge_scans": 4897,
+          "relax_attempts": 4897,
+          "relax_updates": 2941,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.5423
+        },
+        "parity": true
+      },
+      {
+        "step": 14,
+        "edge": "g2331",
+        "kind": "increase-subtree",
+        "old_effective": 3,
+        "new_effective": 7,
+        "impact": {
+          "edge_scans": 31,
+          "relax_attempts": 31,
+          "relax_updates": 14,
+          "settled": 8,
+          "seeds": 7,
+          "subtree_size": 8,
+          "borrowed": false,
+          "elapsed_ms": 1.3766
+        },
+        "full_recompute": {
+          "edge_scans": 4897,
+          "relax_attempts": 4897,
+          "relax_updates": 2942,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.5391
+        },
+        "parity": true
+      },
+      {
+        "step": 15,
+        "edge": "g2721",
+        "kind": "borrowed",
+        "old_effective": 4,
+        "new_effective": null,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.0092
+        },
+        "full_recompute": {
+          "edge_scans": 4896,
+          "relax_attempts": 4896,
+          "relax_updates": 2942,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 4.1528
+        },
+        "parity": true
+      },
+      {
+        "step": 16,
+        "edge": "g2524",
+        "kind": "borrowed",
+        "old_effective": 4,
+        "new_effective": 4,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.9144
+        },
+        "full_recompute": {
+          "edge_scans": 4896,
+          "relax_attempts": 4896,
+          "relax_updates": 2942,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 5.2262
+        },
+        "parity": true
+      },
+      {
+        "step": 17,
+        "edge": "g2330",
+        "kind": "borrowed",
+        "old_effective": 5,
+        "new_effective": 4,
+        "impact": {
+          "edge_scans": 1,
+          "relax_attempts": 1,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.8948
+        },
+        "full_recompute": {
+          "edge_scans": 4896,
+          "relax_attempts": 4896,
+          "relax_updates": 2942,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.4886
+        },
+        "parity": true
+      },
+      {
+        "step": 18,
+        "edge": "g2629",
+        "kind": "borrowed",
+        "old_effective": 2,
+        "new_effective": 7,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.0038
+        },
+        "full_recompute": {
+          "edge_scans": 4896,
+          "relax_attempts": 4896,
+          "relax_updates": 2942,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.5354
+        },
+        "parity": true
+      },
+      {
+        "step": 19,
+        "edge": "g2621",
+        "kind": "increase-subtree",
+        "old_effective": 4,
+        "new_effective": null,
+        "impact": {
+          "edge_scans": 3,
+          "relax_attempts": 3,
+          "relax_updates": 1,
+          "settled": 1,
+          "seeds": 1,
+          "subtree_size": 1,
+          "borrowed": false,
+          "elapsed_ms": 1.8493
+        },
+        "full_recompute": {
+          "edge_scans": 4895,
+          "relax_attempts": 4895,
+          "relax_updates": 2942,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.9667
+        },
+        "parity": true
+      },
+      {
+        "step": 20,
+        "edge": "g2729",
+        "kind": "borrowed",
+        "old_effective": null,
+        "new_effective": 2,
+        "impact": {
+          "edge_scans": 1,
+          "relax_attempts": 1,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 1.6792
+        },
+        "full_recompute": {
+          "edge_scans": 4896,
+          "relax_attempts": 4896,
+          "relax_updates": 2942,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 5.2896
+        },
+        "parity": true
+      },
+      {
+        "step": 21,
+        "edge": "g3843",
+        "kind": "increase-subtree",
+        "old_effective": 2,
+        "new_effective": 4,
+        "impact": {
+          "edge_scans": 239,
+          "relax_attempts": 239,
+          "relax_updates": 87,
+          "settled": 63,
+          "seeds": 21,
+          "subtree_size": 63,
+          "borrowed": false,
+          "elapsed_ms": 1.4234
+        },
+        "full_recompute": {
+          "edge_scans": 4896,
+          "relax_attempts": 4896,
+          "relax_updates": 2941,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.6432
+        },
+        "parity": true
+      },
+      {
+        "step": 22,
+        "edge": "g4145",
+        "kind": "increase-subtree",
+        "old_effective": 5,
+        "new_effective": 8,
+        "impact": {
+          "edge_scans": 4,
+          "relax_attempts": 4,
+          "relax_updates": 2,
+          "settled": 1,
+          "seeds": 2,
+          "subtree_size": 1,
+          "borrowed": false,
+          "elapsed_ms": 1.2907
+        },
+        "full_recompute": {
+          "edge_scans": 4896,
+          "relax_attempts": 4896,
+          "relax_updates": 2942,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 4.4052
+        },
+        "parity": true
+      },
+      {
+        "step": 23,
+        "edge": "g3841",
+        "kind": "borrowed",
+        "old_effective": 3,
+        "new_effective": null,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.0046
+        },
+        "full_recompute": {
+          "edge_scans": 4895,
+          "relax_attempts": 4895,
+          "relax_updates": 2942,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 3.582
+        },
+        "parity": true
+      },
+      {
+        "step": 24,
+        "edge": "g4241",
+        "kind": "decrease-propagation",
+        "old_effective": 4,
+        "new_effective": 2,
+        "impact": {
+          "edge_scans": 5,
+          "relax_attempts": 5,
+          "relax_updates": 2,
+          "settled": 2,
+          "seeds": 1,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 0.8829
+        },
+        "full_recompute": {
+          "edge_scans": 4895,
+          "relax_attempts": 4895,
+          "relax_updates": 2942,
+          "settled": 2500,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 5.3463
+        },
+        "parity": true
+      }
+    ]
+  },
+  "grid_80": {
+    "label": "grid-80x80-localized",
+    "source": 0,
+    "steps": 20,
+    "parity_all_match": true,
+    "impact_total": {
+      "edge_scans": 5375,
+      "relax_attempts": 5375,
+      "relax_updates": 2986,
+      "settled": 2641,
+      "seeds": 50,
+      "subtree_size": 92,
+      "borrowed": false,
+      "elapsed_ms": 64.8566
+    },
+    "full_total": {
+      "edge_scans": 252750,
+      "relax_attempts": 252750,
+      "relax_updates": 150753,
+      "settled": 128000,
+      "seeds": 0,
+      "subtree_size": 0,
+      "borrowed": false,
+      "elapsed_ms": 300.5812
+    },
+    "saving": {
+      "edge_scan_speedup_x": 47.02,
+      "relax_speedup_x": 50.49,
+      "time_speedup_x": 4.63,
+      "edge_scan_reduction_pct": 97.9
+    },
+    "per_step": [
+      {
+        "step": 1,
+        "edge": "g2895",
+        "kind": "borrowed",
+        "old_effective": 4,
+        "new_effective": 5,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.0073
+        },
+        "full_recompute": {
+          "edge_scans": 12640,
+          "relax_attempts": 12640,
+          "relax_updates": 7540,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 13.9088
+        },
+        "parity": true
+      },
+      {
+        "step": 2,
+        "edge": "g2262",
+        "kind": "borrowed",
+        "old_effective": 3,
+        "new_effective": 6,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.0062
+        },
+        "full_recompute": {
+          "edge_scans": 12640,
+          "relax_attempts": 12640,
+          "relax_updates": 7540,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 14.1486
+        },
+        "parity": true
+      },
+      {
+        "step": 3,
+        "edge": "g2574",
+        "kind": "borrowed",
+        "old_effective": 5,
+        "new_effective": null,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.0073
+        },
+        "full_recompute": {
+          "edge_scans": 12639,
+          "relax_attempts": 12639,
+          "relax_updates": 7539,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 13.0364
+        },
+        "parity": true
+      },
+      {
+        "step": 4,
+        "edge": "g2580",
+        "kind": "borrowed",
+        "old_effective": 5,
+        "new_effective": 5,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 2.6564
+        },
+        "full_recompute": {
+          "edge_scans": 12639,
+          "relax_attempts": 12639,
+          "relax_updates": 7539,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 13.1818
+        },
+        "parity": true
+      },
+      {
+        "step": 5,
+        "edge": "g2579",
+        "kind": "decrease-propagation",
+        "old_effective": 5,
+        "new_effective": 1,
+        "impact": {
+          "edge_scans": 4653,
+          "relax_attempts": 4653,
+          "relax_updates": 2651,
+          "settled": 2361,
+          "seeds": 1,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 19.6036
+        },
+        "full_recompute": {
+          "edge_scans": 12639,
+          "relax_attempts": 12639,
+          "relax_updates": 7534,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 13.5996
+        },
+        "parity": true
+      },
+      {
+        "step": 6,
+        "edge": "g2897",
+        "kind": "borrowed",
+        "old_effective": 5,
+        "new_effective": 6,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.0081
+        },
+        "full_recompute": {
+          "edge_scans": 12639,
+          "relax_attempts": 12639,
+          "relax_updates": 7534,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 13.3458
+        },
+        "parity": true
+      },
+      {
+        "step": 7,
+        "edge": "g2893",
+        "kind": "borrowed",
+        "old_effective": 3,
+        "new_effective": null,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.008
+        },
+        "full_recompute": {
+          "edge_scans": 12638,
+          "relax_attempts": 12638,
+          "relax_updates": 7534,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 18.2521
+        },
+        "parity": true
+      },
+      {
+        "step": 8,
+        "edge": "g2575",
+        "kind": "borrowed",
+        "old_effective": 5,
+        "new_effective": 1,
+        "impact": {
+          "edge_scans": 1,
+          "relax_attempts": 1,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 3.4554
+        },
+        "full_recompute": {
+          "edge_scans": 12638,
+          "relax_attempts": 12638,
+          "relax_updates": 7534,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 14.3941
+        },
+        "parity": true
+      },
+      {
+        "step": 9,
+        "edge": "g6279",
+        "kind": "decrease-propagation",
+        "old_effective": 5,
+        "new_effective": 2,
+        "impact": {
+          "edge_scans": 3,
+          "relax_attempts": 3,
+          "relax_updates": 1,
+          "settled": 1,
+          "seeds": 1,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 4.1066
+        },
+        "full_recompute": {
+          "edge_scans": 12638,
+          "relax_attempts": 12638,
+          "relax_updates": 7535,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 14.5073
+        },
+        "parity": true
+      },
+      {
+        "step": 10,
+        "edge": "g6439",
+        "kind": "borrowed",
+        "old_effective": 3,
+        "new_effective": 9,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.0063
+        },
+        "full_recompute": {
+          "edge_scans": 12638,
+          "relax_attempts": 12638,
+          "relax_updates": 7535,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 15.4027
+        },
+        "parity": true
+      },
+      {
+        "step": 11,
+        "edge": "g6605",
+        "kind": "increase-subtree",
+        "old_effective": 1,
+        "new_effective": null,
+        "impact": {
+          "edge_scans": 223,
+          "relax_attempts": 223,
+          "relax_updates": 78,
+          "settled": 56,
+          "seeds": 22,
+          "subtree_size": 56,
+          "borrowed": false,
+          "elapsed_ms": 5.0671
+        },
+        "full_recompute": {
+          "edge_scans": 12637,
+          "relax_attempts": 12637,
+          "relax_updates": 7538,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 15.4981
+        },
+        "parity": true
+      },
+      {
+        "step": 12,
+        "edge": "g6446",
+        "kind": "increase-subtree",
+        "old_effective": 1,
+        "new_effective": 2,
+        "impact": {
+          "edge_scans": 107,
+          "relax_attempts": 107,
+          "relax_updates": 44,
+          "settled": 27,
+          "seeds": 17,
+          "subtree_size": 27,
+          "borrowed": false,
+          "elapsed_ms": 4.4048
+        },
+        "full_recompute": {
+          "edge_scans": 12637,
+          "relax_attempts": 12637,
+          "relax_updates": 7539,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 13.9972
+        },
+        "parity": true
+      },
+      {
+        "step": 13,
+        "edge": "g6438",
+        "kind": "borrowed",
+        "old_effective": 3,
+        "new_effective": 2,
+        "impact": {
+          "edge_scans": 1,
+          "relax_attempts": 1,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 2.931
+        },
+        "full_recompute": {
+          "edge_scans": 12637,
+          "relax_attempts": 12637,
+          "relax_updates": 7539,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 13.7986
+        },
+        "parity": true
+      },
+      {
+        "step": 14,
+        "edge": "g6439",
+        "kind": "borrowed",
+        "old_effective": 9,
+        "new_effective": 6,
+        "impact": {
+          "edge_scans": 1,
+          "relax_attempts": 1,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 2.7652
+        },
+        "full_recompute": {
+          "edge_scans": 12637,
+          "relax_attempts": 12637,
+          "relax_updates": 7539,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 16.773
+        },
+        "parity": true
+      },
+      {
+        "step": 15,
+        "edge": "g6601",
+        "kind": "increase-subtree",
+        "old_effective": 1,
+        "new_effective": null,
+        "impact": {
+          "edge_scans": 11,
+          "relax_attempts": 11,
+          "relax_updates": 4,
+          "settled": 3,
+          "seeds": 3,
+          "subtree_size": 3,
+          "borrowed": false,
+          "elapsed_ms": 5.2677
+        },
+        "full_recompute": {
+          "edge_scans": 12636,
+          "relax_attempts": 12636,
+          "relax_updates": 7539,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 13.5675
+        },
+        "parity": true
+      },
+      {
+        "step": 16,
+        "edge": "g6757",
+        "kind": "decrease-propagation",
+        "old_effective": 5,
+        "new_effective": 1,
+        "impact": {
+          "edge_scans": 7,
+          "relax_attempts": 7,
+          "relax_updates": 3,
+          "settled": 3,
+          "seeds": 1,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 5.8735
+        },
+        "full_recompute": {
+          "edge_scans": 12636,
+          "relax_attempts": 12636,
+          "relax_updates": 7539,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 26.5296
+        },
+        "parity": true
+      },
+      {
+        "step": 17,
+        "edge": "g9990",
+        "kind": "decrease-propagation",
+        "old_effective": 5,
+        "new_effective": 1,
+        "impact": {
+          "edge_scans": 345,
+          "relax_attempts": 345,
+          "relax_updates": 197,
+          "settled": 184,
+          "seeds": 1,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 4.0766
+        },
+        "full_recompute": {
+          "edge_scans": 12636,
+          "relax_attempts": 12636,
+          "relax_updates": 7539,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 13.9486
+        },
+        "parity": true
+      },
+      {
+        "step": 18,
+        "edge": "g10305",
+        "kind": "borrowed",
+        "old_effective": 1,
+        "new_effective": 10,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.0081
+        },
+        "full_recompute": {
+          "edge_scans": 12636,
+          "relax_attempts": 12636,
+          "relax_updates": 7539,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 14.5414
+        },
+        "parity": true
+      },
+      {
+        "step": 19,
+        "edge": "g10622",
+        "kind": "increase-subtree",
+        "old_effective": 3,
+        "new_effective": null,
+        "impact": {
+          "edge_scans": 23,
+          "relax_attempts": 23,
+          "relax_updates": 8,
+          "settled": 6,
+          "seeds": 4,
+          "subtree_size": 6,
+          "borrowed": false,
+          "elapsed_ms": 4.5911
+        },
+        "full_recompute": {
+          "edge_scans": 12635,
+          "relax_attempts": 12635,
+          "relax_updates": 7539,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 14.0761
+        },
+        "parity": true
+      },
+      {
+        "step": 20,
+        "edge": "g10144",
+        "kind": "borrowed",
+        "old_effective": 2,
+        "new_effective": 3,
+        "impact": {
+          "edge_scans": 0,
+          "relax_attempts": 0,
+          "relax_updates": 0,
+          "settled": 0,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": true,
+          "elapsed_ms": 0.0064
+        },
+        "full_recompute": {
+          "edge_scans": 12635,
+          "relax_attempts": 12635,
+          "relax_updates": 7539,
+          "settled": 6400,
+          "seeds": 0,
+          "subtree_size": 0,
+          "borrowed": false,
+          "elapsed_ms": 14.0738
+        },
+        "parity": true
+      }
+    ]
+  }
+}
